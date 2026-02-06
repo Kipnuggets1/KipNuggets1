@@ -1,4 +1,4 @@
-## Hi there 👋
+Hoi welkom in het kippennuggets army
 
 <!--
 **Kipnuggets1/KipNuggets1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
